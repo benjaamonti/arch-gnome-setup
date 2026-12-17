@@ -122,7 +122,7 @@ The repo mirrors the real filesystem structure. Files are copied to their exact 
 ```
 arch-setup/
 ├── home/
-│   └── user/                   →  /home/<user>/
+│   └── user/                    →  /home/<user>/
 │       ├── .p10k.zsh
 │       ├── .zshrc
 │       └── .config/
