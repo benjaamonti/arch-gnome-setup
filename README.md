@@ -143,7 +143,7 @@ arch-setup/
 │           └── neofetch/
 ├── root/                        →  /root/
 │   ├── .p10k.zsh
-│   └── .config/fastfetch/      mini.jsonc + bx-mini.txt (mini logo)
+│   └── .config/fastfetch/      fire-colored logo for root (big + mini)
 └── usr/                         →  /usr/
     └── share/
         └── zsh-sudo/
