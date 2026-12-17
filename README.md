@@ -17,8 +17,8 @@ A single script that turns a fresh Arch Linux + GNOME install into a fully confi
 Clone the repo and run the script:
 
 ```bash
-git clone https://github.com/benjaamonti/Arch.git
-cd Arch
+git clone https://github.com/benjaamonti/arch-gnome-setup.git
+cd arch-gnome-setup
 chmod +x setup.sh
 sudo ./setup.sh
 ```
@@ -68,7 +68,7 @@ Removes GNOME games and other unwanted applications that ship with a default GNO
 | `fzf` | Fuzzy finder |
 | `bat` | `cat` with syntax highlighting |
 | `lsd` | Modern `ls` replacement |
-| `locate` | Fast file location |
+| `plocate` | Fast file location |
 | `vlc` | Media player |
 | `firefox` | Web browser |
 | `micro` | Modern terminal text editor |
@@ -77,6 +77,7 @@ Removes GNOME games and other unwanted applications that ship with a default GNO
 | `fastfetch` | System info tool |
 | `ripgrep` | Fast recursive search |
 | `jq` | JSON processor |
+| `ttf-firacode-nerd` | Nerd Font used by kitty |
 
 If running on a laptop, also installs `power-profiles-daemon` for power management.
 
@@ -134,13 +135,15 @@ arch-setup/
 │           │   │   ├── neofetch.jsonc
 │           │   │   ├── paleofetch.jsonc
 │           │   │   └── screenfetch.jsonc
+│           │   ├── bx.txt          (logo)
 │           │   ├── config.jsonc
 │           │   └── mini.jsonc
 │           ├── kitty/
 │           │   └── kitty.conf
 │           └── neofetch/
 ├── root/                        →  /root/
-│   └── .p10k.zsh
+│   ├── .p10k.zsh
+│   └── .config/fastfetch/      mini.jsonc + bx-mini.txt (mini logo)
 └── usr/                         →  /usr/
     └── share/
         └── zsh-sudo/

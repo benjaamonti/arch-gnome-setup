@@ -81,6 +81,9 @@ USERNAME="${SUDO_USER}"
 USER_HOME="$(getent passwd "$USERNAME" | cut -d: -f6)"
 info "Detected user: ${USERNAME} (home: ${USER_HOME})"
 
+# Always remove the temporary NOPASSWD sudoers rule, even if the script aborts
+trap 'rm -f /etc/sudoers.d/99-setup-nopwd' EXIT
+
 # ── Configuration ─────────────────────────────────────────────────────────────
 
 # Packages to install via pacman
@@ -104,6 +107,7 @@ PACKAGES_INSTALL=(
     fastfetch
     ripgrep
     jq
+    ttf-firacode-nerd   # kitty font
     vlc-plugins-all
     man-db
     # Add more packages here...
