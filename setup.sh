@@ -189,7 +189,7 @@ PACKAGES_FLATPAK=(
 # Files under each source subdir are copied to the matching real path.
 #
 # Expected project layout:
-#   home/user/   →  $HOME/
+#   home/user/   →  /home/<user>/
 #   root/         →  /root/
 #   usr/          →  /usr/
 MIRROR_DIRS=(
